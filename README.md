@@ -7,6 +7,12 @@
 
 ---
 
+### 👨‍💻 Bio
+
+I'm **8k-dev**, a developer passionate about building clean, performant, and modern software. I enjoy turning ideas into working products and continuously learning new technologies.
+
+---
+
 ### 🚀 About Me
 
 I'm a developer passionate about building clean, performant, and modern software. I enjoy turning ideas into working products and continuously learning new technologies.
