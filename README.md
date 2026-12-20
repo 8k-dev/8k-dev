@@ -17,7 +17,7 @@ I'm **8k-dev**, a developer passionate about building clean, performant, and mod
 
 I'm a developer passionate about building clean, performant, and modern software. I enjoy turning ideas into working products and continuously learning new technologies.
 
-- 📫 **Reach me:** hellenicdevs.apps@gmail.com or 4klgtvsok@gmail.com
+- 📫 **Reach me:** hellenicdevs.apps@gmail.com
 - 🌱 **Currently learning:** Full-stack development, system design, and cloud-native architectures
 - 🤝 **Open to:** Collaborating on open-source projects and freelance opportunities
 
@@ -48,9 +48,6 @@ I'm a developer passionate about building clean, performant, and modern software
 <p align="left">
   <a href="mailto:hellenicdevs.apps@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="mailto:4klgtvsok@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-4klgtvsok@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
